@@ -1,2 +1,2 @@
 ### Last sync with Firefox
-main branch synced on 2021-10-01 https://github.com/mozilla-mobile/fenix/commit/526501160c453bc85750737677046ab3547ff3d2
+main branch synced on 2022-08-02 https://github.com/mozilla-mobile/fenix/commit/b230c39a7fef879a97188661ea2d3b561d778581
